@@ -1,5 +1,7 @@
 # ClinicFlow API
 
+Live API: https://clinicflow-api-production-3f135788.up.railway.app
+
 Backend API for a clinic appointment booking demo.
 
 ## Stack
